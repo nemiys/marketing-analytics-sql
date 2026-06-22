@@ -1,6 +1,6 @@
 -- ============================================================
 -- Project:     Marketing Analytics - Digital Advertising
--- Author:      [Your Name]
+-- Author:      Nemi Yossef Hai
 -- Platform:    Google BigQuery
 -- Dataset:     marketing_usecase (UpScale Analytics course)
 -- Description: End-to-end marketing performance analysis covering
